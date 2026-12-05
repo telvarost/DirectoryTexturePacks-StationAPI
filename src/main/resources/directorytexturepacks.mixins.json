@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.github.telvarost.directorytexturepacks.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+  ],
+  "server": [
+  ],
+  "client": [
+    "TexturePacksMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
