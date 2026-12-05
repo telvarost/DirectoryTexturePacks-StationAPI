@@ -13,7 +13,7 @@ import org.lwjgl.opengl.GL11;
 public class DirectoryTexturePack extends TexturePack {
     private int iconId = -1;
     private BufferedImage icon;
-    private File file;
+    public File file;
 
     public DirectoryTexturePack(File file) {
         this.name = file.getName();
