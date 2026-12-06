@@ -49,6 +49,7 @@ public abstract class TexturePackProviderMixin implements ResourcePackProvider {
                     ResourcePackProfile.InsertionPosition.TOP,
                     ResourcePackSource.NONE
             );
+            if (resourcePackProfile != null) profileAdder.accept(resourcePackProfile);
         }
         ci.cancel();
     }
